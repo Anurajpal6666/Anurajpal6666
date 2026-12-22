@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16191f,50:222730,100:2e3440&height=215&section=header&text=Hi,%20I%27m%20Anuraj%20Pal&fontSize=58&fontColor=e6dfd3&animation=fadeIn&fontAlignY=42&desc=BCA%20Student%20%7C%20Backend%2C%20AI%2FML%20%26%20DSA&descSize=19&descAlignY=66" alt="Anuraj Pal Header Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16191f,50:222730,100:2e3440&height=215&section=header&text=Hi,%20I%27m%20Anuraj%20Pal&fontSize=58&fontColor=e6dfd3&animation=fadeIn&fontAlignY=42&desc=BCA%20Student%20%7C%20Backend%2C%20AI%2FML%20and%20DSA&descSize=19&descAlignY=66" alt="Anuraj Pal Header Banner" width="100%" />
 </p>
 
 <!-- Typing Tagline -->
@@ -18,9 +18,10 @@
 <!-- Quick Links & Visitor Counter -->
 <p align="center">
   <a href="https://github.com/Anurajpal6666"><img src="https://img.shields.io/badge/GitHub-16191f?style=for-the-badge&logo=github&logoColor=e6dfd3" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/anuraj-pal-5b448a359/"><img src="https://img.shields.io/badge/LinkedIn-1d2f42?style=for-the-badge&logo=linkedin&logoColor=e6dfd3" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/anurajpal/"><img src="https://img.shields.io/badge/LeetCode-2e3440?style=for-the-badge&logo=leetcode&logoColor=c9a96e" alt="LeetCode" /></a>
   <a href="mailto:anurajpal3506@gmail.com"><img src="https://img.shields.io/badge/Email-3a2e25?style=for-the-badge&logo=gmail&logoColor=e6dfd3" alt="Email" /></a>
-  <a href="https://visitcount.itsvg.in"><img src="https://komarev.com/ghpvc/?username=Anurajpal6666&label=Profile%20Views&color=2e3440&style=for-the-badge" alt="Profile Views" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Anurajpal6666&label=Profile+Views&color=2e3440&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -133,23 +134,10 @@
 
 ---
 
-### GitHub Stats
-
-<p align="center">
-  <img height="168" src="https://github-readme-stats.shion.dev/api?username=Anurajpal6666&theme=dark&bg_color=16191f&title_color=c9a96e&text_color=d4cfc5&icon_color=b89352&border_color=2f3542&hide_border=false&include_all_commits=false&count_private=false" alt="Anuraj Pal's GitHub Stats" />
-  &nbsp;
-  <img height="168" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Anurajpal6666&theme=dark&bg_color=16191f&title_color=c9a96e&text_color=d4cfc5&border_color=2f3542&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Anurajpal6666&background=16191f&border=2f3542&stroke=2f3542&ring=c9a96e&fire=b89352&currStreakNum=e6dfd3&sideNums=e6dfd3&currStreakLabel=c9a96e&sideLabels=a8a298&dates=8a857c" alt="GitHub Streak Stats" />
-</p>
-
----
-
 ### Connect
 
 - **GitHub:** [https://github.com/Anurajpal6666](https://github.com/Anurajpal6666)
+- **LinkedIn:** [https://www.linkedin.com/in/anuraj-pal-5b448a359/](https://www.linkedin.com/in/anuraj-pal-5b448a359/)
 - **Email:** [anurajpal3506@gmail.com](mailto:anurajpal3506@gmail.com)
 
 <!-- Footer Banner -->
