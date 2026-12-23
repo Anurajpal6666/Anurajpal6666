@@ -1,6 +1,6 @@
-<!-- Header Banner -->
+<!-- Header Banner (GitSkins Creative Hero) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16191f,50:222730,100:2e3440&height=215&section=header&text=Hi,%20I%27m%20Anuraj%20Pal&fontSize=58&fontColor=e6dfd3&animation=fadeIn&fontAlignY=42&desc=BCA%20Student%20%7C%20Backend%2C%20AI%2FML%20and%20DSA&descSize=19&descAlignY=66" alt="Anuraj Pal Header Banner" width="100%" />
+  <img src="https://www.gitskins.com/api/section/creative-hero?username=anurajpal6666&pal=lime&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206576748%3Fu%3D189cdceead9e586634e5eaaf5ce73f37fe1b516a%26v%3D4&pv=Z1p5cKyrAvM9KTyw" alt="Anuraj Pal Hero Banner" width="100%" />
 </p>
 
 <!-- Typing Tagline -->
