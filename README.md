@@ -1,18 +1,18 @@
-<!-- Header Banner -->
+<!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16191f,50:222730,100:2e3440&height=215&section=header&text=Hi,%20I%27m%20Anuraj%20Pal&fontSize=58&fontColor=e6dfd3&animation=fadeIn&fontAlignY=42&desc=BCA%20Student%20%7C%20Backend%2C%20AI%2FML%20and%20DSA&descSize=19&descAlignY=66" alt="Anuraj Pal Header Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16191f,50:222730,100:2e3440&height=220&section=header&text=Hi,%20I%27m%20Anuraj%20Pal&fontSize=56&fontColor=e6dfd3&animation=scaleIn&fontAlignY=40&desc=BCA%20Student%20%7C%20Backend%2C%20AI%2FML%20and%20DSA&descSize=19&descAlignY=66" alt="Anuraj Pal Header Banner" width="100%" />
 </p>
 
-<!-- Typing Tagline -->
+<!-- Animated Typing Tagline -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1100&color=C9A96E&center=true&vCenter=true&width=600&lines=BCA+Student+%40+IEM+Kolkata;Python%2C+PyTorch+%26+Backend+Engineering;Data+Structures+%26+Algorithms+in+Python+%26+C%2B%2B;PostgreSQL%2C+Flask%2C+Django+%26+Cloud+Deployments" alt="Typing SVG" />
+  <a href="https://github.com/Anurajpal6666">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1000&color=C9A96E&center=true&vCenter=true&repeat=true&width=640&lines=BCA+Student+at+IEM+Kolkata;Building+AgentForge%2C+NEXUS+Desk+and+MediDoc+AI;Python%2C+PyTorch%2C+Flask+and+PostgreSQL;Data+Structures+and+Algorithms+in+Python+and+C%2B%2B" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   Pursuing a <strong>Bachelor of Computer Applications (BCA)</strong> at the <strong>Institute of Engineering &amp; Management (IEM), Kolkata</strong>.<br />
-  Focused on backend systems, applied machine learning, relational databases, and consistent DSA problem-solving.
+  Focused on backend engineering, applied machine learning, relational databases, and consistent DSA problem-solving.
 </p>
 
 <!-- Quick Links & Visitor Counter -->
@@ -29,10 +29,22 @@
 ### About Me
 
 - **Education:** BCA student at **IEM Kolkata** (Sector V, Salt Lake).
-- **Currently Building:** **NEXUS Desk**, an AI-powered IT support ticket classification pipeline built with **PyTorch**, **scikit-learn**, **Flask**, and **PostgreSQL**.
+- **Currently Building:**
+  - **NEXUS Desk** — AI-powered IT support ticket classification pipeline (`PyTorch`, `TF-IDF`, `Flask`, `PostgreSQL`).
+  - **AgentForge** — Python tooling and agent experimentation on GitHub.
+  - **MediDoc AI** — Educational document layout analysis and blood-report extraction app (`OpenCV`, `OCR`, `PyTorch`, `Flask`, `PostgreSQL`; non-diagnostic).
 - **Core Interests:** Backend APIs, neural network pipelines, relational database design, and **Data Structures & Algorithms** on LeetCode.
-- **Exploring Next:** **FastAPI**, deeper **scikit-learn** workflows, and ANN architectures.
-- **Design Approach:** Prefer clean, understated, human-crafted interfaces over loud neon aesthetics.
+- **Design Approach:** Clean, readable code and understated, human-crafted interfaces over loud neon templates.
+
+<details>
+  <summary><b>More About My Workflow &amp; Focus Areas</b></summary>
+  <br />
+  <ul>
+    <li><b>Environment:</b> Windows PC with VS Code, Google Colab, Python <code>.venv</code>, Git, SQLite 3, and PostgreSQL.</li>
+    <li><b>Practice &amp; Study:</b> LeetCode problems in Python alongside GATE-level DSA (Stacks, Queues, Linked Lists, Hashing, Array Pointers).</li>
+    <li><b>Exploring Next:</b> Deeper PyTorch training workflows, SQL run logging, and clean Flask backend architectures.</li>
+  </ul>
+</details>
 
 ---
 
@@ -85,19 +97,23 @@
 #### Web & Version Control
 <table>
   <tr>
-    <td align="center" width="104">
+    <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="44" height="44" alt="HTML5" />
       <br /><sub><b>HTML5</b></sub>
     </td>
-    <td align="center" width="104">
+    <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="44" height="44" alt="CSS3" />
       <br /><sub><b>CSS3</b></sub>
     </td>
-    <td align="center" width="104">
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" />
+      <br /><sub><b>JavaScript</b></sub>
+    </td>
+    <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="44" height="44" alt="Bootstrap" />
       <br /><sub><b>Bootstrap</b></sub>
     </td>
-    <td align="center" width="104">
+    <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="44" height="44" alt="Git" />
       <br /><sub><b>Git</b></sub>
     </td>
@@ -111,6 +127,7 @@
   <img src="https://img.shields.io/badge/Jinja-33292a?style=flat-square&logo=jinja&logoColor=e6dfd3" alt="Jinja" />
   <img src="https://img.shields.io/badge/Pandas-1e2030?style=flat-square&logo=pandas&logoColor=c9a96e" alt="Pandas" />
   <img src="https://img.shields.io/badge/scikit--learn-222730?style=flat-square&logo=scikitlearn&logoColor=f7931e" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/OpenCV-1c262d?style=flat-square&logo=opencv&logoColor=9ec5db" alt="OpenCV" />
   <img src="https://img.shields.io/badge/SQLite-1c2530?style=flat-square&logo=sqlite&logoColor=8ab4d8" alt="SQLite" />
   <br />
   <img src="https://img.shields.io/badge/CUDA-1b211b?style=flat-square&logo=nvidia&logoColor=8ab060" alt="NVIDIA CUDA" />
@@ -127,10 +144,24 @@
 
 | Project | Stack / Notes | Link |
 | :--- | :--- | :--- |
-| **NEXUS Desk** *(In Progress)* | AI-powered IT ticket classification pipeline (Python, PyTorch, scikit-learn, Flask, PostgreSQL) | Active build |
+| **NEXUS Desk** *(In Progress)* | AI-powered IT ticket classification pipeline (`Python`, `PyTorch`, `TF-IDF`, `Flask`, `PostgreSQL`) | Active build |
+| **AgentForge** | Python project repository (`main.py`, `functions/get_files_info.py`) | [`AgentForge`](https://github.com/Anurajpal6666/AgentForge) |
+| **MediDoc AI** *(Planning / Build)* | Educational document layout analysis and blood-report extraction (`OpenCV`, `OCR`, `PyTorch`, `Flask`, `PostgreSQL`) | In design |
 | **Smart Interview Practice Platform** | Repository on GitHub | [`Smart-Interview-Practice-Platform-`](https://github.com/Anurajpal6666/Smart-Interview-Practice-Platform-) |
 | **Distributed Crowd Computing Web Server** | Collaborator repository | [`s0UMo/Distributed-Crowd-Computing-Web-Server`](https://github.com/s0UMo/Distributed-Crowd-Computing-Web-Server) |
 | **track** | Repository on GitHub | [`track`](https://github.com/Anurajpal6666/track) |
+
+---
+
+### Contribution Animation
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anurajpal6666/Anurajpal6666/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anurajpal6666/Anurajpal6666/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Anurajpal6666/Anurajpal6666/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
 
 ---
 
@@ -140,7 +171,12 @@
 - **LinkedIn:** [https://www.linkedin.com/in/anuraj-pal-5b448a359/](https://www.linkedin.com/in/anuraj-pal-5b448a359/)
 - **Email:** [anurajpal3506@gmail.com](mailto:anurajpal3506@gmail.com)
 
-<!-- Footer Banner -->
+<!-- Animated Terminal Sign-Off -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16191f,50:222730,100:2e3440&height=110&section=footer" alt="Footer Banner" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=4000&pause=1500&color=A8A298&center=true&vCenter=true&repeat=true&width=520&lines=%24+Open+to+collaborations+and+Python+builds;%24+Practicing+DSA+and+building+ML+pipelines" alt="Terminal Sign-Off" />
+</p>
+
+<!-- Animated Footer Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16191f,50:222730,100:2e3440&height=110&section=footer&animation=twinkling" alt="Footer Banner" width="100%" />
 </p>
