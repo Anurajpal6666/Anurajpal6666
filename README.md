@@ -29,9 +29,9 @@
 
 ### About Me
 
-- **Education:** BCA student at **IEM Kolkata** (Sector V, Salt Lake).
-- **Core Interests:** Happy to put in the hard work to learn anything new—mostly tinkering with AI/ML, databases, and APIs through practical problem-solving, clean tooling, and steady everyday learning.
-- **Beyond Code:** Playing, reading books, short trips, music, and occasional creative builds for friends.
+- **🎓Education:** BCA student at **IEM Kolkata** (Sector V, Salt Lake).🏛️
+- **⚙️Core Interests:** Happy to put in the hard work to learn anything new—mostly tinkering with AI/ML, databases, and APIs through practical problem-solving, clean tooling, and steady everyday learning.💡
+- **🌿Beyond Code:** Playing, reading books, short trips, music, and occasional creative builds for friends🎧.
 
 <details>
   <summary><b>More About My Workflow &amp; Focus Areas</b></summary>
