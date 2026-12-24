@@ -1,4 +1,5 @@
 <!-- Animated Header Banner -->
+# 🌌 Welcome to My Github!
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16191f,50:222730,100:2e3440&height=220&section=header&text=Hi,%20I%27m%20Anuraj%20Pal&fontSize=56&fontColor=e6dfd3&animation=scaleIn&fontAlignY=40&desc=BCA%20Student%20%7C%20Backend%2C%20AI%2FML%20and%20DSA&descSize=19&descAlignY=66" alt="Anuraj Pal Header Banner" width="100%" />
 </p>
