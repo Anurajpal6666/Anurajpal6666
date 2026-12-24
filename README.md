@@ -29,12 +29,8 @@
 ### About Me
 
 - **Education:** BCA student at **IEM Kolkata** (Sector V, Salt Lake).
-- **Currently Building:**
-  - **NEXUS Desk** — AI-powered IT support ticket classification pipeline (`PyTorch`, `TF-IDF`, `Flask`, `PostgreSQL`).
-  - **AgentForge** — Python tooling and agent experimentation on GitHub.
-  - **MediDoc AI** — Educational document layout analysis and blood-report extraction app (`OpenCV`, `OCR`, `PyTorch`, `Flask`, `PostgreSQL`; non-diagnostic).
-- **Core Interests:** Backend APIs, neural network pipelines, relational database design, and **Data Structures & Algorithms** on LeetCode.
-- **Design Approach:** Clean, readable code and understated, human-crafted interfaces over loud neon templates.
+- **Core Interests:** Happy to put in the hard work to learn anything new—mostly tinkering with AI/ML, databases, and APIs through practical problem-solving, clean tooling, and steady everyday learning.
+- **Beyond Code:** Playing, reading books, short trips, music, and occasional creative builds for friends.
 
 <details>
   <summary><b>More About My Workflow &amp; Focus Areas</b></summary>
@@ -144,14 +140,12 @@
 
 | Project | Stack / Notes | Link |
 | :--- | :--- | :--- |
-| **NEXUS Desk** *(In Progress)* | AI-powered IT ticket classification pipeline (`Python`, `PyTorch`, `TF-IDF`, `Flask`, `PostgreSQL`) | Active build |
+| **NEXUS Desk** | AI-powered IT ticket classification pipeline (`Python`, `PyTorch`, `TF-IDF`, `Flask`, `PostgreSQL`) | [`nexus-desk`](https://github.com/Anurajpal6666/nexus-desk) |
 | **AgentForge** | Python project repository (`main.py`, `functions/get_files_info.py`) | [`AgentForge`](https://github.com/Anurajpal6666/AgentForge) |
 | **MediDoc AI** *(Planning / Build)* | Educational document layout analysis and blood-report extraction (`OpenCV`, `OCR`, `PyTorch`, `Flask`, `PostgreSQL`) | In design |
 | **Smart Interview Practice Platform** | Repository on GitHub | [`Smart-Interview-Practice-Platform-`](https://github.com/Anurajpal6666/Smart-Interview-Practice-Platform-) |
 | **Distributed Crowd Computing Web Server** | Collaborator repository | [`s0UMo/Distributed-Crowd-Computing-Web-Server`](https://github.com/s0UMo/Distributed-Crowd-Computing-Web-Server) |
 | **track** | Repository on GitHub | [`track`](https://github.com/Anurajpal6666/track) |
-
----
 
 ---
 
