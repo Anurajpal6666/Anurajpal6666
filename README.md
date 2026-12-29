@@ -72,21 +72,25 @@
 #### ML, Data &amp; Databases
 <table>
   <tr>
-    <td align="center" width="104">
+    <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="44" height="44" alt="PyTorch" />
       <br /><sub><b>PyTorch</b></sub>
     </td>
-    <td align="center" width="104">
+    <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy" />
       <br /><sub><b>NumPy</b></sub>
     </td>
-    <td align="center" width="104">
+    <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="PostgreSQL" />
       <br /><sub><b>PostgreSQL</b></sub>
     </td>
-    <td align="center" width="104">
+    <td align="center" width="96">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="44" height="44" alt="MySQL" />
       <br /><sub><b>MySQL</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="44" height="44" alt="Redis" />
+      <br /><sub><b>Redis</b></sub>
     </td>
   </tr>
 </table>
