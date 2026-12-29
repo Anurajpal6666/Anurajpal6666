@@ -141,14 +141,14 @@
 
 <!-- Animated Project Spotlight Ticker -->
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=14&amp;duration=2800&amp;pause=1400&amp;color=C9A96E&amp;vCenter=true&amp;repeat=true&amp;width=560&amp;height=28&amp;lines=%E2%96%B8+Active+Build%3A+NEXUS+Desk+and+AgentForge;%E2%96%B8+In+Design%3A+MediDoc+AI+Document+Pipeline;%E2%96%B8+Live+Deployment%3A+SURAKSHA+on+Vercel" alt="Project Spotlight" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=14&amp;duration=2800&amp;pause=1400&amp;color=C9A96E&amp;vCenter=true&amp;repeat=true&amp;width=560&amp;height=28&amp;lines=%E2%96%B8+Active+Build%3A+NEXUS+Desk+and+AgentForge;%E2%96%B8+Active+Build%3A+MediDoc+AI+%28MediDoc-AI_ml%29;%E2%96%B8+Live+Deployment%3A+SURAKSHA+on+Vercel" alt="Project Spotlight" />
 </p>
 
 | Project | Stack / Notes | Link |
 | :--- | :--- | :--- |
 | **NEXUS Desk** | AI-powered IT ticket classification pipeline (`Python`, `PyTorch`, `TF-IDF`, `Flask`, `PostgreSQL`) | [`nexus-desk`](https://github.com/Anurajpal6666/nexus-desk) |
 | **AgentForge** | Python project repository (`main.py`, `functions/get_files_info.py`) | [`AgentForge`](https://github.com/Anurajpal6666/AgentForge) |
-| **MediDoc AI** *(Planning / Build)* | Educational document layout analysis and blood-report extraction (`OpenCV`, `OCR`, `PyTorch`, `Flask`, `PostgreSQL`) | In design |
+| **MediDoc AI** | Educational document layout analysis and blood-report extraction (`OpenCV`, `OCR`, `PyTorch`, `Flask`, `PostgreSQL`) | [`MediDoc-AI_ml`](https://github.com/Anurajpal6666/MediDoc-AI_ml) |
 | **Smart Interview Practice Platform** | Repository on GitHub | [`Smart-Interview-Practice-Platform-`](https://github.com/Anurajpal6666/Smart-Interview-Practice-Platform-) |
 | **Distributed Crowd Computing Web Server** | Collaborator repository | [`s0UMo/Distributed-Crowd-Computing-Web-Server`](https://github.com/s0UMo/Distributed-Crowd-Computing-Web-Server) |
 | **track** | Repository on GitHub | [`track`](https://github.com/Anurajpal6666/track) |
